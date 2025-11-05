@@ -1,0 +1,4 @@
+Case,Service Level,Total Cost,Lost Sales,Waste,Initial Inventory,ROP,ROQ,LT
+B_stockout_expensive,1.0,708.32,0.0,0.0,134,69,90,1
+C_balanced,1.0,708.32,0.0,0.0,134,69,90,1
+A_waste_expensive,1.0,1285.42,0.0,121.78,134,69,90,1
